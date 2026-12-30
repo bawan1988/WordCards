@@ -1,0 +1,28 @@
+# macOS 系统文件
+.DS_Store
+
+# 备份文件
+*.bak-*
+
+# 与 Word Cards.html 完全相同的旧命名副本（保留英文名版）
+单词卡.html
+
+# 翻页动画选型实验（历史产物，已被最终方案取代）
+翻页效果-第二批.html
+翻页效果选型.html
+
+# 已内嵌进 HTML 的历史独立解析器
+parser.mjs
+
+# 设计探索过程文档（结论已收进 polish-log.md）
+directions.md
+direction-approved.md
+
+# 三个方向的历史设计初稿与截图
+design-demos/
+
+# 测试截图与样本（开发自检的产物/输入）
+refs/
+
+# 开发自检脚本
+tools/
